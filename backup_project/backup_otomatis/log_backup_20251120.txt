@@ -1,0 +1,33 @@
+--- Backup Dimulai pada: 20251120_084624 ---
+Mencari file di: /home/alisya/proyek2/data_penting
+Tidak ada file baru yang ditemukan untuk di-backup.
+--- Status Akhir Backup: GAGAL ---
+Backup Selesai pada: 20251120_084625
+---
+--- Backup Dimulai pada: 20251120_085127 ---
+Mencari file di: /home/alisya/proyek2/data_penting
+Tidak ada file baru yang ditemukan untuk di-backup.
+--- Status Akhir Backup: GAGAL ---
+Backup Selesai pada: 20251120_085127
+---
+--- Backup Dimulai pada: 20251120_091242 ---
+Mencari file di: /home/alisya/proyek2/backup_project/data_penting
+Tidak ada file baru yang ditemukan untuk di-backup.
+--- Status Akhir Backup: GAGAL ---
+Backup Selesai pada: 20251120_091242
+---
+--- Backup Dimulai pada: 20251120_091658 ---
+Mencari file di: /home/alisya/proyek2/backup_project/data_penting
+Tidak ada file baru yang ditemukan untuk di-backup.
+--- Status Akhir Backup: GAGAL ---
+Backup Selesai pada: 20251120_091658
+---
+--- Backup Dimulai pada: 20251120_092042 ---
+Mencari file di: /home/alisya/proyek2/backup_project/data_penting
+Ditemukan 4 file untuk di-backup.
+Membuat dan mengompres file: backup_20251120_092042.tar.gz
+tar: Removing leading `/' from member names
+tar: Removing leading `/' from hard link targets
+--- Status Akhir Backup: BERHASIL ---
+Backup Selesai pada: 20251120_092042
+---
